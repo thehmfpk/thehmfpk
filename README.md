@@ -17,6 +17,9 @@
   <a href="https://linkedin.com/in/hafiz-muhammad-faizan01">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-6366f1?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+  <a href="https://github.com/thehmfpk">
+  <img src="https://komarev.com/ghpvc/?username=thehmfpk&label=PROFILE+VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views"/>
+  </a>
 </p>
 
 ---
